@@ -10,6 +10,9 @@ Research Objectives:
   3) To evaluate whether the anticipated benefits of XBRL adoption justify the implementation costs and challenges at the CSE
 
 The research methodology comprises 3 phases:
-  1) Phase I - Literature review
-  2) Phase II - Development of the prototype
-  3) Phase III - Evaluation of the prototype
+  
+  Phase I - Literature review
+  
+  Phase II - Development of the prototype
+  
+  Phase III - Evaluation of the prototype
